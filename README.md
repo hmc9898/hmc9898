@@ -1,50 +1,15 @@
-# 👋 Hi, I'm Heather Marie!
+## About Me
 
-**Data Science & Analytics | Python & SQL | Business Intelligence | Operations Leadership | Process Improvement**
+I'm a healthcare operations professional with a background in multi-site operations, team leadership, performance analytics and continuous process improvement.
 
-Welcome to my GitHub!
+My interests include data science, operational intelligence, workflow automation and developing data-driven solutions to complex business challenges.
 
-I'm a data science professional with a background in pharmacy operations, team leadership, and process improvement. I hold a Data Science certificate from TripleTen, where I developed practical skills in Python, SQL, machine learning, statistical analysis, and data visualization.
+### Areas of Focus
+- Data analysis and visualization
+- Business and operational intelligence
+- Process optimization and automation
+- Workforce management and productivity analytics
+- Healthcare systems and operations
+- Continuous improvement and strategic problem-solving
 
-My experience combines technical problem-solving with real-world operational leadership, including workflow optimization, performance monitoring, data accuracy, and developing scalable processes.
-
-My projects explore predictive modeling, customer churn analysis, time series forecasting, computer vision, and interactive dashboards using Streamlit.
-
-I'm particularly interested in using data and technology to improve operational efficiency, support informed decision-making, and solve meaningful business challenges.
-
----
-
-## 🔧 Technical Skills
-- **Languages:** Python, SQL  
-- **Tools & Libraries:** pandas, NumPy, scikit-learn, LightGBM, XGBoost, TensorFlow, PyTorch  
-- **Visualization:** matplotlib, seaborn, Plotly, Altair  
-- **Dashboards:** Streamlit  
-- **Environments:** Jupyter Notebook, Git, Bash  
-
----
-
-## 📌 Featured Projects
-
-- 🔹 [Churn Prediction for Beta Bank](https://github.com/hmc9898/churn-prediction-beta-bank) – Supervised ML to flag at-risk customers  
-- 🔹 [Spotify Streaming Dashboard](https://github.com/hmc9898/spotify-streaming-dashboard-2023) – Streamlit dashboard exploring top streamed songs  
-- 🔹 [Gold Recovery Prediction](https://github.com/hmc9898/gold-recovery-prediction) – Predictive modeling to optimize industrial gold yield  
-- 🔹 [Age Detection with Deep Learning](https://github.com/hmc9898/age-detection-deep-learning) – ResNet50 model estimating age from facial images  
-- 🔹 [Time Series Forecasting](https://github.com/hmc9898/time-series-forecasting-sarima) – SARIMA model for temporal business data  
-
-
-### 😄 Pronouns:
-She/Her
-
----
-
-### ⚡ Fun fact:
-Before switching careers, I worked across 29 pharmacies in New York — building speed, precision, and calm under pressure. That same mindset now powers my data science work.
----
-
-## 💬 Let’s Connect
-
-- 💼 [LinkedIn](https://linkedin.com/in/hmc2025)  
-- 📧 hculligan12302@gmail.com  
-- 🌐 [GitHub Portfolio](https://github.com/hmc9898)
-
-Thanks for stopping by!
+I'm passionate about bridging the gap between operational leadership and technology to improve efficiency, accuracy and organizational performance.
